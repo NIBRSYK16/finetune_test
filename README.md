@@ -30,7 +30,7 @@
 ##  目录结构
 
 ```
-testmods/
+finetune_test/
 ├── generate_mbpp_dataset.py        # 数据生成脚本（自演进逻辑）
 ├── finetune.py                      # 模型微调脚本
 ├── compare_models_evaluation.py    # 模型对比评估脚本
@@ -63,7 +63,6 @@ testmods/
 
 **使用方法**：
 ```bash
-cd testmods
 python generate_mbpp_dataset.py [start_index] [max_items]
 ```
 
@@ -97,7 +96,6 @@ python generate_mbpp_dataset.py [start_index] [max_items]
 
 **使用方法**：
 ```bash
-cd testmods
 python finetune.py
 ```
 
@@ -124,7 +122,6 @@ python finetune.py
 
 **使用方法**：
 ```bash
-cd testmods
 python finetune.py
 ```
 
@@ -151,7 +148,6 @@ python finetune.py
 
 **使用方法**：
 ```bash
-cd testmods
 python compare_models_evaluation.py
 ```
 
